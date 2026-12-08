@@ -1,4 +1,4 @@
-bread_price = 60
-milk_price = 40
+bread_price = int(input("Enter price of bread: "))
+milk_price = int(input("Enter price of milk: "))
 total = bread_price + milk_price
-print(total)
+print("Total price of bread and milk is:", total)
