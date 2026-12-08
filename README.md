@@ -1,0 +1,1 @@
+A small Python program that adds shop prices.
